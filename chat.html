@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Standalone Message and Voice Chat module for NutriBloom.">
+    <title>Message &amp; Voice Chat | NutriBloom</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chat.css">
+    <script src="chat.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html#home" class="logo">
+                <div class="logo-symbol">
+                    <span class="flower">✿</span>
+                    <span class="leaf">❧</span>
+                </div>
+                <div class="logo-text">
+                    <h2>Nutri<span>Bloom</span></h2>
+                    <p>NOURISH. NURTURE. BLOOM.</p>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#bmi">BMI Calculator</a></li>
+                <li><a href="index.html#meal-tracker">Meal Tracker</a></li>
+                <li><a href="chat.html" class="active-link">Chat &amp; Voice</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="section chat-page">
+        <p class="eyebrow">STANDALONE COMMUNICATION MODULE</p>
+        <h1 class="section-title">Message &amp; Voice Chat</h1>
+        <p class="section-description">
+            Send private text messages, speak with voice input, listen to replies, or record short voice notes.
+        </p>
+
+        <div class="chat-shell">
+            <aside class="chat-sidebar">
+                <div class="profile-card">
+                    <div class="avatar">🌿</div>
+                    <div>
+                        <h3>Dt. Kavya Nair</h3>
+                        <p class="role">Nutrition Support</p>
+                        <span class="status">● Ready</span>
+                    </div>
+                </div>
+
+                <div class="controls-stack">
+                    <h4>Voice Controls</h4>
+
+                    <button type="button" class="btn" id="voiceCallBtn">🎙️ Start Voice Chat</button>
+                    <button type="button" class="btn secondary" id="recordAudioBtn">⏺️ Record Voice Note</button>
+
+                    <label class="toggle-row" for="autoSpeakToggle">
+                        <input type="checkbox" id="autoSpeakToggle" checked>
+                        <span>Read replies aloud</span>
+                    </label>
+
+                    <label for="voiceLangSelect">Voice Language</label>
+                    <select id="voiceLangSelect">
+                        <option value="en-IN">English (India)</option>
+                        <option value="ta-IN">Tamil (India)</option>
+                        <option value="en-US">English (US)</option>
+                    </select>
+
+                    <button type="button" class="btn secondary small-btn" id="clearChatBtn">Clear Chat</button>
+                </div>
+
+                <p class="small-note" id="voiceStatus" aria-live="polite">
+                    Voice ready. Tap "Start Voice Chat" to speak.
+                </p>
+            </aside>
+
+            <section class="chat-panel" aria-label="Message and voice chat window">
+                <div class="chat-header">
+                    <div>
+                        <h3>Chat Room</h3>
+                        <p id="callTimer" class="hidden">Voice session: 00:00</p>
+                    </div>
+                    <button type="button" class="delete-meal hidden" id="endCallBtn">End Voice</button>
+                </div>
+
+                <div class="quick-prompts" id="quickPrompts">
+                    <button type="button" class="chip" data-text="What should I eat before workout?">Pre-workout</button>
+                    <button type="button" class="chip" data-text="Best post-workout protein meal?">Post-workout</button>
+                    <button type="button" class="chip" data-text="How much protein should I eat daily?">Daily protein</button>
+                </div>
+
+                <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+                <form class="chat-composer" id="chatForm">
+                    <input
+                        type="text"
+                        id="chatInput"
+                        placeholder="Type a message or tap mic..."
+                        autocomplete="off"
+                        required
+                    >
+                    <button type="button" class="btn secondary mic-btn" id="micBtn" title="Speak message" aria-label="Speak message">
+                        🎤
+                    </button>
+                    <button type="submit" class="btn send-btn">Send</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo">Nutri<span>Bloom</span></div>
+        <p>Nourish. Nurture. Bloom.</p>
+        <a href="index.html#home">Back to Home ↑</a>
+        <p>© 2027 NutriBloom. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

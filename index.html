@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NutriBloom helps you build healthier habits through personalised nutrition guidance, diet chart packages, meal tracking and wellness support.">
+    <title>NutriBloom | Nourish. Nurture. Bloom.</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <div class="logo-symbol">
+                    <span class="flower">✿</span>
+                    <span class="leaf">❧</span>
+                </div>
+                <div class="logo-text">
+                    <h2>Nutri<span>Bloom</span></h2>
+                    <p>NOURISH. NURTURE. BLOOM.</p>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#categories">Wellness</a></li>
+                <li><a href="#bmi">BMI Calculator</a></li>
+                <li><a href="#meal-tracker">Meal Tracker</a></li>
+                <li><a href="#chat-voice">Chat &amp; Voice</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">YOUR JOURNEY TO BETTER HEALTH</p>
+            <h1>
+                Nourish Your Body.
+                <span>Bloom Into Health.</span>
+            </h1>
+            <p>
+                Discover a healthier lifestyle with balanced nutrition,
+                personalised diet charts, mindful eating and simple wellness habits.
+                Your journey to a healthier you starts here.
+            </p>
+            <a href="#packages" class="btn">View Diet Chart Packages</a>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <p class="eyebrow">GET TO KNOW US</p>
+        <h2 class="section-title">About NutriBloom</h2>
+        <p class="section-description">
+            NutriBloom is a nutrition and wellness platform designed
+            to make healthy living simple, practical and sustainable.
+            We believe that good health begins with small,
+            consistent lifestyle changes.
+        </p>
+
+        <div class="feature-container">
+            <div class="feature-card">
+                <span>🥗</span>
+                <h3>Balanced Nutrition</h3>
+                <p>Learn how to create balanced meals and make healthier food choices.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🌱</span>
+                <h3>Healthy Lifestyle</h3>
+                <p>Develop everyday habits that support your physical and mental well-being.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>💗</span>
+                <h3>Personalised Guidance</h3>
+                <p>Explore nutrition guidance and wellness support suited to your goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section why-us" id="why-us">
+        <p class="eyebrow">OUR PHILOSOPHY</p>
+        <h2 class="section-title">Why Choose NutriBloom?</h2>
+        <p class="section-description">
+            Healthy living does not have to be complicated.
+            We focus on practical steps that fit into everyday life.
+        </p>
+
+        <div class="approach-container">
+            <div class="approach-card">
+                <h3>🌿 Simple Approach</h3>
+                <p>Easy-to-understand nutrition information and realistic lifestyle suggestions.</p>
+            </div>
+
+            <div class="approach-card">
+                <h3>🥑 Food First</h3>
+                <p>Focus on balanced meals, nutritious foods and mindful eating habits.</p>
+            </div>
+
+            <div class="approach-card">
+                <h3>✨ Sustainable Habits</h3>
+                <p>Build healthy routines that you can maintain over time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section services" id="services">
+        <p class="eyebrow">WHAT WE OFFER</p>
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-description">
+            Explore tools and resources to support your nutrition and wellness journey.
+        </p>
+
+        <div class="service-container">
+            <div class="service-card">
+                <span>🍎</span>
+                <h3>Nutrition Guidance</h3>
+                <p>Learn about balanced nutrition and healthier food choices.</p>
+            </div>
+
+            <div class="service-card">
+                <span>📋</span>
+                <h3>Meal Planning</h3>
+                <p>Organise your meals and develop a balanced eating routine.</p>
+            </div>
+
+            <div class="service-card">
+                <span>🏋️</span>
+                <h3>Pre &amp; Post Workout Advice</h3>
+                <p>Simple fuel tips before training and recovery meals afterwards.</p>
+            </div>
+
+            <div class="service-card">
+                <span>📖</span>
+                <h3>Wellness Education</h3>
+                <p>Explore useful information about nutrition and healthy living.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section packages" id="packages">
+        <p class="eyebrow">PAID DIET CHART PLANS</p>
+        <h2 class="section-title">Diet Chart Packages</h2>
+        <p class="section-description">
+            Structured diet chart packages tailored to your routine, meal preferences, and recovery goals.
+        </p>
+
+        <div class="package-container">
+            <div class="package-card">
+                <span class="package-badge">Starter</span>
+                <h3>Basic Diet Chart</h3>
+                <p class="package-price">₹299–₹399</p>
+                <p class="package-sub">Essential weekly structure with a downloadable chart.</p>
+                <ul class="package-features">
+                    <li>✔ Personalised 7-day diet chart</li>
+                    <li>✔ Breakfast, lunch, dinner and snacks</li>
+                    <li>✔ Food alternatives</li>
+                    <li>✔ Basic nutrition guidelines</li>
+                    <li>✔ PDF download</li>
+                </ul>
+                <button type="button" class="btn select-package" data-plan="Basic Diet Chart (₹299–₹399)">Choose Basic</button>
+            </div>
+
+            <div class="package-card featured">
+                <span class="package-badge">Most Popular</span>
+                <h3>Advanced Diet Package</h3>
+                <p class="package-price">₹599–₹799</p>
+                <p class="package-sub">Deeper customisation with shopping and follow-up support.</p>
+                <ul class="package-features">
+                    <li>✔ Personalised 15-day diet chart</li>
+                    <li>✔ Disease-specific dietary considerations</li>
+                    <li>✔ Portion size guidance</li>
+                    <li>✔ Food substitution list</li>
+                    <li>✔ Grocery shopping suggestions</li>
+                    <li>✔ One follow-up consultation</li>
+                </ul>
+                <button type="button" class="btn select-package" data-plan="Advanced Diet Package (₹599–₹799)">Choose Advanced</button>
+            </div>
+
+            <div class="package-card">
+                <span class="package-badge">Comprehensive</span>
+                <h3>Complete Nutrition Care</h3>
+                <p class="package-price">₹999–₹1,499</p>
+                <p class="package-sub">Full monthly planning with ongoing reviews and edits.</p>
+                <ul class="package-features">
+                    <li>✔ Personalised 30-day diet chart</li>
+                    <li>✔ Weekly meal variations</li>
+                    <li>✔ Detailed food guidance</li>
+                    <li>✔ Progress monitoring</li>
+                    <li>✔ Two follow-up consultations</li>
+                    <li>✔ Diet chart modifications</li>
+                </ul>
+                <button type="button" class="btn select-package" data-plan="Complete Nutrition Care (₹999–₹1,499)">Choose Complete Care</button>
+            </div>
+        </div>
+
+        <p class="small-note">
+            Disease-specific dietary considerations are educational and should be coordinated with a qualified clinician or registered dietitian.
+        </p>
+    </section>
+
+    <section class="section categories" id="categories">
+        <p class="eyebrow">EXPLORE WELLNESS</p>
+        <h2 class="section-title">Your Health, Your Priorities</h2>
+        <p class="section-description">
+            Explore different areas of health and wellness.
+        </p>
+
+        <div class="category-container">
+            <div class="category-card">
+                🍓
+                <h3>Healthy Eating</h3>
+            </div>
+
+            <div class="category-card">
+                💪
+                <h3>Fitness and Activity</h3>
+            </div>
+
+            <div class="category-card">
+                💧
+                <h3>Hydration</h3>
+            </div>
+
+            <div class="category-card">
+                😴
+                <h3>Sleep and Recovery</h3>
+            </div>
+
+            <div class="category-card">
+                🩺
+                <h3>Diet for Specific Disease Conditions</h3>
+            </div>
+
+            <div class="category-card">
+                🧘
+                <h3>Mindful Living</h3>
+            </div>
+        </div>
+
+        <p class="small-note">
+            Condition-specific diet information is educational and should be personalised with a qualified clinician or dietitian.
+        </p>
+    </section>
+
+    <section class="section bmi-section" id="bmi">
+        <p class="eyebrow">KNOW YOUR NUMBERS</p>
+        <h2 class="section-title">BMI Calculator</h2>
+        <p class="section-description">
+            Enter your height and weight to calculate your Body Mass Index.
+        </p>
+
+        <div class="calculator">
+            <label for="weight">Weight (kg)</label>
+            <input type="number" id="weight" placeholder="Enter your weight" min="1" step="0.1">
+
+            <label for="height">Height (cm)</label>
+            <input type="number" id="height" placeholder="Enter your height" min="1" step="0.1">
+
+            <button class="btn" id="calculateBMI" type="button">Calculate BMI</button>
+
+            <div class="result" id="bmiResult" aria-live="polite"></div>
+
+            <p class="small-note">
+                BMI is a screening measure and does not independently determine your health status.
+            </p>
+        </div>
+    </section>
+
+    <section class="section meal-tracker" id="meal-tracker">
+        <p class="eyebrow">YOUR DAILY FOOD JOURNAL</p>
+        <h2 class="section-title">My Meal Journal</h2>
+        <p class="section-description">
+            Keep track of your daily meals and monitor your nutrition intake.
+        </p>
+
+        <div class="tracker-container">
+            <div class="tracker-top">
+                <div>
+                    <h3 class="tracker-heading">Daily Overview</h3>
+                    <p>Your nutrition summary for the selected day.</p>
+                </div>
+
+                <label for="mealDate">
+                    Select Date
+                    <input type="date" id="mealDate">
+                </label>
+            </div>
+
+            <div class="nutrition-summary">
+                <h3>Today's Nutrition</h3>
+
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <span>🔥</span>
+                        <strong id="totalCalories">0</strong>
+                        <small>Calories (kcal)</small>
+                    </div>
+
+                    <div class="summary-card">
+                        <span>🥚</span>
+                        <strong id="totalProtein">0</strong>
+                        <small>Protein (g)</small>
+                    </div>
+
+                    <div class="summary-card">
+                        <span>🍞</span>
+                        <strong id="totalCarbs">0</strong>
+                        <small>Carbs (g)</small>
+                    </div>
+
+                    <div class="summary-card">
+                        <span>🥑</span>
+                        <strong id="totalFat">0</strong>
+                        <small>Fat (g)</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-records">
+                <div class="records-heading">
+                    <h3>Your Meals</h3>
+                    <button type="button" class="btn" id="showMealForm">+ Add a Meal</button>
+                </div>
+
+                <form id="mealForm" class="meal-form hidden">
+                    <h3 class="tracker-heading">Add Food Details</h3>
+
+                    <label for="mealType">Meal Type</label>
+                    <select id="mealType" required>
+                        <option value="">Select meal type</option>
+                        <option value="On waking up">On waking up</option>
+                        <option value="Breakfast">Breakfast</option>
+                        <option value="Mid morning">Mid morning</option>
+                        <option value="Lunch">Lunch</option>
+                        <option value="Mid evening">Mid evening</option>
+                        <option value="Dinner">Dinner</option>
+                        <option value="Bed time">Bed time</option>
+                    </select>
+
+                    <label for="foodName">Food Name</label>
+                    <input
+                        type="text"
+                        id="foodName"
+                        list="foodSuggestions"
+                        placeholder="Type any food: Warm lemon water, Poha salad, Idli, Curd rice..."
+                        required
+                    >
+                    <datalist id="foodSuggestions">
+                        <option value="Warm lemon water"></option>
+                        <option value="Soaked almonds"></option>
+                        <option value="Fenugreek water"></option>
+                        <option value="Jeera water"></option>
+                        <option value="Soaked raisins"></option>
+                        <option value="Poha salad"></option>
+                        <option value="Idli"></option>
+                        <option value="Dosa"></option>
+                        <option value="Pongal"></option>
+                        <option value="Upma"></option>
+                        <option value="Oats"></option>
+                        <option value="Boiled egg"></option>
+                        <option value="Apple"></option>
+                        <option value="Banana"></option>
+                        <option value="Papaya"></option>
+                        <option value="Buttermilk"></option>
+                        <option value="Coconut water"></option>
+                        <option value="Roasted chana"></option>
+                        <option value="Vegetable rice"></option>
+                        <option value="Curd rice"></option>
+                        <option value="Chapati"></option>
+                        <option value="Sambar"></option>
+                        <option value="Dal tadka"></option>
+                        <option value="Paneer"></option>
+                        <option value="Grilled chicken"></option>
+                        <option value="Green tea"></option>
+                        <option value="Sprouts salad"></option>
+                        <option value="Sundal"></option>
+                        <option value="Makhana"></option>
+                        <option value="Coffee"></option>
+                        <option value="Vegetable soup"></option>
+                        <option value="Grilled fish"></option>
+                        <option value="Tofu"></option>
+                        <option value="Khichdi"></option>
+                        <option value="Warm milk"></option>
+                        <option value="Turmeric milk"></option>
+                        <option value="Chamomile tea"></option>
+                        <option value="Soaked walnuts"></option>
+                    </datalist>
+
+                    <div id="nutrientPreview" class="nutrient-preview hidden" aria-live="polite">
+                        <span>Calories: <strong id="previewCalories">-</strong></span>
+                        <span>Protein: <strong id="previewProtein">-</strong></span>
+                        <span>Carbs: <strong id="previewCarbs">-</strong></span>
+                        <span>Fat: <strong id="previewFat">-</strong></span>
+                    </div>
+
+                    <label for="portion">Portion</label>
+                    <input
+                        type="text"
+                        id="portion"
+                        placeholder="Example: 1 cup, 2 pieces, 150 g"
+                        required
+                    >
+
+                    <div class="nutrition-inputs">
+                        <div>
+                            <label for="calories">Calories (kcal)</label>
+                            <input type="number" id="calories" placeholder="0" min="0" step="0.1" required>
+                        </div>
+
+                        <div>
+                            <label for="protein">Protein (g)</label>
+                            <input type="number" id="protein" placeholder="0" min="0" step="0.1" required>
+                        </div>
+
+                        <div>
+                            <label for="carbs">Carbs (g)</label>
+                            <input type="number" id="carbs" placeholder="0" min="0" step="0.1" required>
+                        </div>
+
+                        <div>
+                            <label for="fat">Fat (g)</label>
+                            <input type="number" id="fat" placeholder="0" min="0" step="0.1" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn">Save Meal</button>
+                    <button type="button" class="btn secondary" id="cancelMealForm">Cancel</button>
+
+                    <p id="mealMessage" aria-live="polite"></p>
+                </form>
+
+                <div id="mealList">
+                    <p>No meals logged yet. Click "Add a Meal" to get started.</p>
+                </div>
+            </div>
+
+            <p class="small-note tracker-disclaimer">
+                Nutrient values are auto-filled from built-in foods, smart estimates, or online food data and can be edited manually.
+                Actual values may vary depending on ingredients and portion sizes.
+            </p>
+        </div>
+    </section>
+
+    <section class="cta-section" id="workout-nutrition">
+        <p class="eyebrow">PRE &amp; POST WORKOUT FUEL</p>
+        <h2>Ready to Pair Meals With Your Workouts?</h2>
+        <p>
+            Log quick energy carbs before exercise and protein-rich meals afterwards
+            to support recovery and daily stamina.
+        </p>
+        <a href="#meal-tracker" class="btn">Log Your Next Meal</a>
+    </section>
+
+    <section class="section chat-section" id="chat-voice">
+        <p class="eyebrow">MESSAGE &amp; VOICE CHAT</p>
+        <h2 class="section-title">Chat With Us</h2>
+        <p class="section-description">
+            Send a text message, speak using your mic, record a voice note, or listen to replies.
+        </p>
+
+        <div class="tracker-container" id="inlineChatBox">
+            <div class="tracker-top">
+                <div>
+                    <h3 class="tracker-heading">
+                        Nutrition Support Chat
+                        <span class="chat-badge hidden" id="inlineUnreadBadge" aria-live="polite">0</span>
+                    </h3>
+                    <p id="inlineVoiceStatus" aria-live="polite">Voice ready. Tap Speak or Start Voice Chat.</p>
+                </div>
+                <div class="chat-actions">
+                    <button type="button" class="btn" id="inlineVoiceCallBtn">🎙️ Start Voice Chat</button>
+                    <button type="button" class="btn secondary" id="inlineRecordBtn">⏺️ Voice Note</button>
+                    <button type="button" class="btn secondary" id="inlineNotifyToggleBtn" aria-pressed="true">🔔 Alerts On</button>
+                </div>
+            </div>
+
+            <div class="chat-toast hidden" id="inlineChatToast" role="status" aria-live="polite"></div>
+
+            <div class="nutrition-summary chat-feed" id="inlineChatMessages" aria-live="polite">
+                <div class="meal-entry">
+                    <div>
+                        <h4>Nutritionist</h4>
+                        <p>Vanakkam! Ask about meals, pre/post workout fuel, or tap Speak.</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="inlineChatForm" class="chat-form">
+                <label for="inlineChatInput">Your Message</label>
+                <input type="text" id="inlineChatInput" placeholder="Type a message or speak..." autocomplete="off" required>
+
+                <div class="chat-composer-btns">
+                    <button type="submit" class="btn">Send Message</button>
+                    <button type="button" class="btn secondary" id="inlineMicBtn">🎤 Speak</button>
+                    <button type="button" class="btn secondary" id="inlineSpeakLastBtn">🔊 Read Last Reply</button>
+                    <button type="button" class="btn secondary clear-btn" id="inlineClearChatBtn">Clear</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-description">
+            Have a question or want to book a diet chart package?
+            Send us a message.
+        </p>
+
+        <form class="contact-form" id="contactForm">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="selectedPlan">Selected Package</label>
+            <select id="selectedPlan">
+                <option value="">General Inquiry</option>
+                <option value="Basic Diet Chart (₹299–₹399)">Basic Diet Chart — ₹299–₹399</option>
+                <option value="Advanced Diet Package (₹599–₹799)">Advanced Diet Package — ₹599–₹799</option>
+                <option value="Complete Nutrition Care (₹999–₹1,499)">Complete Nutrition Care — ₹999–₹1,499</option>
+            </select>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formMessage" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Nutri<span>Bloom</span></div>
+        <p>Nourish. Nurture. Bloom.</p>
+        <p>Your journey towards a healthier lifestyle starts here.</p>
+        <a href="#home">Back to Top ↑</a>
+        <p>© 2027 NutriBloom. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
